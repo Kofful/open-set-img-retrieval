@@ -1,0 +1,8 @@
+run_name,purpose,gpu,minutes
+B1_supervised,baseline B1,NVIDIA GeForce RTX 5070 Laptop GPU,0.007
+B1_supervised,baseline B1,NVIDIA GeForce RTX 5070 Laptop GPU,1.451
+B1_supervised,baseline B1,NVIDIA GeForce RTX 5070 Laptop GPU,4.191
+B1_supervised,baseline B1,NVIDIA GeForce RTX 5070 Laptop GPU,3.985
+B1_supervised,baseline B1,NVIDIA GeForce RTX 5070 Laptop GPU,1.447
+B1_supervised,baseline B1,NVIDIA GeForce RTX 5070 Laptop GPU,4.005
+B1_supervised,baseline B1,NVIDIA GeForce RTX 5070 Laptop GPU,3.935
