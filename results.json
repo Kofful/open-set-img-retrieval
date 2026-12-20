@@ -1,0 +1,69 @@
+{
+  "protocol": "cub200-openset-v1",
+  "runs": [
+    {
+      "name": "B0_random_init",
+      "time": "2026-12-20 02:32",
+      "split": "val",
+      "init": "scratch",
+      "loss": "none",
+      "label_fraction": 0.0,
+      "epochs": 0,
+      "gpu_minutes": 0.0,
+      "seed": 0,
+      "R@1": 0.13590604026845637,
+      "R@2": 0.22483221476510068,
+      "R@4": 0.38422818791946306,
+      "R@8": 0.5570469798657718,
+      "mAP@R": 0.01824559384557312
+    },
+    {
+      "name": "B0_random_init",
+      "time": "2026-12-20 02:32",
+      "split": "test",
+      "init": "scratch",
+      "loss": "none",
+      "label_fraction": 0.0,
+      "epochs": 0,
+      "gpu_minutes": 0.0,
+      "seed": 0,
+      "R@1": 0.03798109385550304,
+      "R@2": 0.06701553004726536,
+      "R@4": 0.11715057393652938,
+      "R@8": 0.19395678595543553,
+      "mAP@R": 0.0031546323610115987
+    },
+    {
+      "name": "B2_imagenet_frozen",
+      "time": "2026-12-20 02:32",
+      "split": "val",
+      "init": "imagenet",
+      "loss": "none",
+      "label_fraction": 0.0,
+      "epochs": 0,
+      "gpu_minutes": 0.0,
+      "seed": 0,
+      "R@1": 0.8791946308724832,
+      "R@2": 0.9261744966442953,
+      "R@4": 0.962248322147651,
+      "R@8": 0.9823825503355704,
+      "mAP@R": 0.4373058979335521
+    },
+    {
+      "name": "B2_imagenet_frozen",
+      "time": "2026-12-20 02:32",
+      "split": "test",
+      "init": "imagenet",
+      "loss": "none",
+      "label_fraction": 0.0,
+      "epochs": 0,
+      "gpu_minutes": 0.0,
+      "seed": 0,
+      "R@1": 0.4888588791357191,
+      "R@2": 0.6137744767049291,
+      "R@4": 0.737677245104659,
+      "R@8": 0.8468939905469277,
+      "mAP@R": 0.11679613760427372
+    }
+  ]
+}
