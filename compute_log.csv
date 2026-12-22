@@ -6,3 +6,15 @@ B1_supervised,baseline B1,NVIDIA GeForce RTX 5070 Laptop GPU,3.985
 B1_supervised,baseline B1,NVIDIA GeForce RTX 5070 Laptop GPU,1.447
 B1_supervised,baseline B1,NVIDIA GeForce RTX 5070 Laptop GPU,4.005
 B1_supervised,baseline B1,NVIDIA GeForce RTX 5070 Laptop GPU,3.935
+B1_supervised,baseline B1,NVIDIA GeForce RTX 5070 Laptop GPU,5.407
+ssl_simclr,E1 pretraining,NVIDIA GeForce RTX 5070 Laptop GPU,0.000
+B1_supervised,baseline B1,NVIDIA GeForce RTX 5070 Laptop GPU,5.043
+B1_supervised,baseline B1,NVIDIA GeForce RTX 5070 Laptop GPU,5.529
+B1_supervised,baseline B1,NVIDIA GeForce RTX 5070 Laptop GPU,4.899
+ssl_simclr,E1 pretraining,NVIDIA GeForce RTX 5070 Laptop GPU,0.001
+ssl_simclr,E1 pretraining,NVIDIA GeForce RTX 5070 Laptop GPU,0.029
+ssl_simclr,E1 pretraining,NVIDIA GeForce RTX 5070 Laptop GPU,1.211
+ssl_simclr,E1 pretraining,NVIDIA GeForce RTX 5070 Laptop GPU,2.489
+ssl_simclr,E1 pretraining,NVIDIA GeForce RTX 5070 Laptop GPU,0.146
+ssl_simclr,E1 pretraining,NVIDIA GeForce RTX 5070 Laptop GPU,0.651
+ssl_simclr,E1 pretraining,NVIDIA GeForce RTX 5070 Laptop GPU,2.444
