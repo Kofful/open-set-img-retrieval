@@ -84,3 +84,18 @@ ssl_simclr,E1 pretraining,NVIDIA GeForce RTX 5070 Laptop GPU,7.301
 ssl_simsiam,E1 pretraining,NVIDIA GeForce RTX 5070 Laptop GPU,0.793
 ssl_simclr,E1 pretraining,NVIDIA GeForce RTX 5070 Laptop GPU,18.834
 ssl_simsiam,E1 pretraining,NVIDIA GeForce RTX 5070 Laptop GPU,18.871
+E2_contrastive_imagenet_s0,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,3.622
+E2_contrastive_imagenet_s1,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,3.512
+E2_contrastive_imagenet_s2,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,3.514
+E2_contrastive_ssl:simclr_s0,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,3.509
+E2_contrastive_ssl:simclr_s1,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,3.525
+E2_contrastive_ssl:simclr_s2,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,3.502
+E2_arcface_imagenet_s0,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,2.741
+E2_arcface_imagenet_s1,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,2.409
+E2_arcface_imagenet_s2,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,2.419
+E2_arcface_ssl:simclr_s0,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,2.678
+E2_arcface_ssl:simclr_s1,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,2.314
+E2_arcface_ssl:simclr_s2,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,2.529
+E2_contrastive_imagenet_s0,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,0.086
+E2_contrastive_imagenet_s0,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,0.907
+E2_contrastive_imagenet_s1,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,0.217

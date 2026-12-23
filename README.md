@@ -2,7 +2,7 @@
 - Vladyslav Cherniuk
 
 
-# Appendix A
+# Appendix A. AI usage
 
 ### B1
 
@@ -11,6 +11,10 @@ I used AI to consult me on joining the backbone and a new head. I didn't figure 
 ### E1
 
 I used AI to consult me on implementing losses for SimCLR and SimSiam. I implemented them with mathematical errors.
+
+### E2
+
+I used AI to implement the miner and two losses I chose: pair (contrastive) and ArcFace.
 
 # Appendix B
 TBD compute_log.csv
