@@ -16,5 +16,9 @@ I used AI to consult me on implementing losses for SimCLR and SimSiam. I impleme
 
 I used AI to implement the miner and two losses I chose: pair (contrastive) and ArcFace.
 
+### E3
+
+I used AI to implement running experiments with different seeds and label fractions and plotting label efficiency.
+
 # Appendix B
 TBD compute_log.csv
