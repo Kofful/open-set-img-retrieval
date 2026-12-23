@@ -18,7 +18,11 @@ I used AI to implement the miner and two losses I chose: pair (contrastive) and 
 
 ### E3
 
-I used AI to implement running experiments with different seeds and label fractions and plotting label efficiency.
+I used AI to implement running experiments with different seeds and label fractions and for plotting label efficiency.
+
+### E4
+
+I used AI to implement SVD for visualizing the noise and to implement HNSW Flat index.
 
 # Appendix B
 TBD compute_log.csv
