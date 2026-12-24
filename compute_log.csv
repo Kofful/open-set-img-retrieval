@@ -146,3 +146,35 @@ E3_arcface_ssl:simclr_f0.1_s2,E3 label efficiency,NVIDIA GeForce RTX 5070 Laptop
 E3_arcface_ssl:simclr_f1.0_s0,E3 label efficiency,NVIDIA GeForce RTX 5070 Laptop GPU,3.820
 E3_arcface_ssl:simclr_f1.0_s1,E3 label efficiency,NVIDIA GeForce RTX 5070 Laptop GPU,3.548
 E3_arcface_ssl:simclr_f1.0_s2,E3 label efficiency,NVIDIA GeForce RTX 5070 Laptop GPU,3.687
+E5_simclr_frozen_bn_e100_s0,E5 frozen BatchNorm,NVIDIA GeForce RTX 5070 Laptop GPU,0.020
+E5_simclr_frozen_bn_e100_s0,E5 frozen BatchNorm,NVIDIA GeForce RTX 5070 Laptop GPU,0.135
+E5_simclr_frozen_bn_e100_s0,E5 frozen BatchNorm,NVIDIA GeForce RTX 5070 Laptop GPU,4.141
+E5_simclr_frozen_bn_e20_s0,E5 frozen BatchNorm,NVIDIA GeForce RTX 5070 Laptop GPU,7.333
+B1_supervised,baseline B1,NVIDIA GeForce RTX 5070 Laptop GPU,4.470
+ssl_simclr,E1 pretraining,NVIDIA GeForce RTX 5070 Laptop GPU,33.378
+ssl_simsiam,E1 pretraining,NVIDIA GeForce RTX 5070 Laptop GPU,33.309
+E2_contrastive_imagenet_s0,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,3.657
+E2_contrastive_imagenet_s1,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,3.702
+E2_contrastive_imagenet_s2,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,3.594
+E2_contrastive_ssl:simclr_s0,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,3.591
+E2_contrastive_ssl:simclr_s1,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,3.643
+E2_contrastive_ssl:simclr_s2,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,3.644
+E2_arcface_imagenet_s0,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,3.591
+E2_arcface_imagenet_s1,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,3.430
+E2_arcface_imagenet_s2,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,3.518
+E2_arcface_ssl:simclr_s0,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,3.634
+E2_arcface_ssl:simclr_s1,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,3.594
+E2_arcface_ssl:simclr_s2,E2 metric learning,NVIDIA GeForce RTX 5070 Laptop GPU,3.483
+E3_arcface_imagenet_f0.1_s0,E3 label efficiency,NVIDIA GeForce RTX 5070 Laptop GPU,1.804
+E3_arcface_imagenet_f0.1_s1,E3 label efficiency,NVIDIA GeForce RTX 5070 Laptop GPU,2.068
+E3_arcface_imagenet_f0.1_s2,E3 label efficiency,NVIDIA GeForce RTX 5070 Laptop GPU,2.137
+E3_arcface_imagenet_f1.0_s0,E3 label efficiency,NVIDIA GeForce RTX 5070 Laptop GPU,3.855
+E3_arcface_imagenet_f1.0_s1,E3 label efficiency,NVIDIA GeForce RTX 5070 Laptop GPU,3.399
+E3_arcface_imagenet_f1.0_s2,E3 label efficiency,NVIDIA GeForce RTX 5070 Laptop GPU,3.495
+E3_arcface_ssl:simclr_f0.1_s0,E3 label efficiency,NVIDIA GeForce RTX 5070 Laptop GPU,2.359
+E3_arcface_ssl:simclr_f0.1_s1,E3 label efficiency,NVIDIA GeForce RTX 5070 Laptop GPU,2.372
+E3_arcface_ssl:simclr_f0.1_s2,E3 label efficiency,NVIDIA GeForce RTX 5070 Laptop GPU,2.374
+E3_arcface_ssl:simclr_f1.0_s0,E3 label efficiency,NVIDIA GeForce RTX 5070 Laptop GPU,3.888
+E3_arcface_ssl:simclr_f1.0_s1,E3 label efficiency,NVIDIA GeForce RTX 5070 Laptop GPU,3.598
+E3_arcface_ssl:simclr_f1.0_s2,E3 label efficiency,NVIDIA GeForce RTX 5070 Laptop GPU,3.487
+E5_simclr_frozen_bn_e100_s0,E5 frozen BatchNorm,NVIDIA GeForce RTX 5070 Laptop GPU,32.889

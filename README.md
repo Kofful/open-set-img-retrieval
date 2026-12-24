@@ -24,5 +24,9 @@ I used AI to implement running experiments with different seeds and label fracti
 
 I used AI to implement SVD for visualizing the noise and to implement HNSW Flat index.
 
+### E5
+
+I used AI to implement t-SNE for visualizing class distribution, to plot failures and to re-run the SSL with frozen batch normalization.
+
 # Appendix B
 TBD compute_log.csv
